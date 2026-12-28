@@ -9,6 +9,7 @@ Central public GitHub Pages hub hosting standalone privacy policies for all **Ag
 | App | Package ID | Privacy Policy URL |
 | --- | --- | --- |
 | WordHop — Sight Words & Phonics | `com.developer.agilabs.wordhop` | https://developer-agilabs.github.io/privacy-policies/wordhop/ |
+| NutriLocal — Diet, Calorie & BMI Tracker | `com.developer.agilabs.nutrilocal.app` | https://developer-agilabs.github.io/privacy-policies/nutrilocal/ |
 
 ## Adding a New App
 

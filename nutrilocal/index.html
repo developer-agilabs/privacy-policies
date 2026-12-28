@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriLocal — Privacy Policy</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px 18px 60px;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1e293b;
+      background: #f0faff;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 28px 26px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      border: 2px solid #e2ecf5;
+    }
+    h1 { color: #0f766e; margin-top: 0; }
+    h2 { color: #0d9488; margin-top: 26px; font-size: 1.2rem; }
+    .badge {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #065f46;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    a { color: #0d9488; }
+    code {
+      font-size: 0.9em;
+      background: #f1f5f9;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .meta {
+      font-size: 0.94rem;
+      color: #475569;
+      margin-bottom: 16px;
+    }
+    .note {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin: 16px 0;
+      font-size: 0.94rem;
+      color: #115e59;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #e2ecf5;
+      font-size: 0.9rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="badge">100% Offline • Zero Internet Permission • Zero Ads</div>
+    <h1>NutriLocal Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> NutriLocal — Diet, Calorie &amp; BMI Tracker (<code>com.developer.agilabs.nutrilocal.app</code>)<br />
+      <strong>Developer:</strong> Agilabs<br />
+      <strong>Effective date:</strong> December 28, 2026
+    </p>
+    <p>
+      NutriLocal is a privacy-first diet, calorie, micronutrient, step, and BMI tracker built
+      to work completely offline on your Android device. We believe your health and nutrition data
+      belongs solely to you.
+    </p>
+
+    <div class="note">
+      <strong>Summary:</strong> NutriLocal requests <strong>no <code>INTERNET</code> permission</strong>,
+      collects no personal data, includes no ads or analytics SDKs, and disables Android cloud backups.
+      Nothing you enter leaves your device unless you explicitly export a local JSON backup yourself.
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>We do not collect, transmit, share, or sell any personal or health data.</strong></p>
+    <ul>
+      <li>No accounts, sign-ups, logins, or email addresses are required.</li>
+      <li>No analytics, crash-reporting SDKs, advertising SDKs, or third-party trackers are included.</li>
+      <li>No <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, location, camera, microphone, or contacts permissions are requested.</li>
+    </ul>
+
+    <h2>2. Local On-Device Storage</h2>
+    <p>
+      All information you enter—including your optional display name, age, sex (for BMR calculation),
+      height, current and target weight, activity level, daily step goal, logged meals, water intake,
+      weight history, step counts, logged workouts, and custom foods—is stored <strong>solely in a
+      local SQLite database on your device</strong>.
+    </p>
+    <p>
+      Android cloud auto-backup and device-to-device data extraction are explicitly disabled
+      (<code>android:allowBackup="false"</code>) so your health logs are not silently uploaded to
+      external backup services.
+    </p>
+
+    <h2>3. Permissions Used</h2>
+    <ul>
+      <li>
+        <strong>Physical Activity (<code>android.permission.ACTIVITY_RECOGNITION</code>):</strong>
+        Requested only on Android 10+ if you opt in to live step counting. It is used exclusively to
+        read your device’s built-in low-power hardware step-counter sensor (<code>Sensor.TYPE_STEP_COUNTER</code>)
+        and calculate daily steps, distance, and estimated active calories burnt locally on your device.
+        No GPS or location data is accessed, and step data is never transmitted anywhere.
+      </li>
+    </ul>
+    <p>
+      If you deny this permission or your device lacks a hardware step sensor, the app continues to
+      work normally using manual step and workout logging.
+    </p>
+
+    <h2>4. User-Initiated Backups (Export / Restore)</h2>
+    <p>
+      NutriLocal provides optional <strong>Export</strong> and <strong>Restore</strong> actions in
+      the <strong>Profile</strong> tab using Android’s Storage Access Framework. Backup files are
+      plain JSON files saved only to the location you choose. If you choose to save a backup file to
+      a cloud drive or share it with another app, that file is governed by the privacy policy of the
+      service you selected.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because Agilabs has no servers or copies of your data, you control retention and deletion directly.
+      You can permanently erase all saved data at any time by:
+    </p>
+    <ul>
+      <li>Opening <strong>Profile → Erase All Local Data</strong> inside the app,</li>
+      <li>Clearing the app’s storage in Android <strong>Settings → Apps → NutriLocal → Storage</strong>, or</li>
+      <li>Uninstalling the app from your device.</li>
+    </ul>
+
+    <h2>6. Bundled Open Food Databases &amp; Third-Party Services</h2>
+    <p>
+      NutriLocal includes a read-only offline food database bundled inside the app package—no network
+      requests are made to search foods. Data is sourced from:
+    </p>
+    <ul>
+      <li>
+        <strong>Indian Nutrient Databank (INDB 2024)</strong> — Anuvaad Solutions &amp; collaborators
+        (incorporating ICMR-NIN IFCT 2017/2004, UK CoFID, USDA, and Indian recipes), Open Access (CC BY).
+      </li>
+      <li>
+        <strong>USDA FoodData Central</strong> — SR Legacy (2018-04) &amp; Foundation Foods (2025-04-24),
+        Public Domain (CC0 1.0).
+      </li>
+    </ul>
+    <p>No third-party SDKs, ad networks, or remote APIs are connected to the app.</p>
+
+    <h2>7. Health &amp; Medical Disclaimer</h2>
+    <p>
+      Calorie targets, BMR/TDEE, BMI categories (including WHO and ICMR Asian-Indian cutoffs),
+      macro/micronutrient percentages, and MET-based active calorie estimates are provided for
+      <strong>general informational and wellness purposes only</strong>. NutriLocal is not a medical
+      device and does not replace professional medical, dietary, or clinical advice. Consult a
+      qualified healthcare professional before starting any weight-loss or nutrition program.
+    </p>
+
+    <h2>8. Children’s Privacy</h2>
+    <p>
+      NutriLocal does not knowingly collect personal information from anyone, including children under
+      13 (or the applicable age of consent in your region), because no data is collected or transmitted
+      by the app.
+    </p>
+
+    <h2>9. Changes &amp; Contact</h2>
+    <p>
+      If future versions of NutriLocal introduce optional online features (such as barcode lookup or
+      cloud sync), this privacy policy will be updated clearly before those features are released.
+    </p>
+    <p>
+      Questions or privacy requests? Please contact Agilabs via the developer support email listed on
+      the NutriLocal Google Play Store page.
+    </p>
+
+    <footer><a href="../">← All Agilabs App Privacy Policies</a> • NutriLocal • Effective December 28, 2026</footer>
+  </main>
+</body>
+</html>
